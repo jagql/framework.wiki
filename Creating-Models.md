@@ -3,7 +3,7 @@
 Define a model, and then populate the examples
 
 ```js
-const jsonApi = require('@coding-blocks/jsonapi-server')
+const jsonApi = require('jagapi')
 const sqlHandler = require('../handlers/sequelize').createHandler()
 const Joi = jsonApi.Joi
 
