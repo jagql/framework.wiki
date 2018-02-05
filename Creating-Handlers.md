@@ -2,7 +2,7 @@
 Allows persistence to Postgres/MySQL via Sequelize
 
 ```js
-const SQLStore = require('@coding-blocks/jsonapi-store-sequelize')
+const SQLStore = require('jagapi-sequelize')
 const debug = require('debug')('qbounty:sql')
 const config = require('../../config')
 
