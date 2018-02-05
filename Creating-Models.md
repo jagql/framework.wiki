@@ -11,7 +11,7 @@ const Joi = jsonApi.Joi
 jsonApi.define({
     namespace: 'json:api',
     resource: 'users',
-    handler: sqlHandler,
+    handlers: sqlHandler,
     primaryKey: 'autoincrement',
     attributes: {
         id: Joi.string(),
