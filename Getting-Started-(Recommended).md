@@ -1,9 +1,9 @@
 # Installation
 
-## Install Jsonapi server stuff
+## Install JAGAPI server stuff
 
 ```
-npm install @coding-blocks/jsonapi-server @coding-blocks/jsonapi-store-sequelize
+npm install jagapi jagapi-sequelize
 ```
 Install DB drivers
 
@@ -29,7 +29,7 @@ _NOTE: We are using a config.js file for common information_
 
 ```js
 const config = require('../config')
-const jsonAPI = require('@coding-blocks/jsonapi-server')
+const jsonAPI = require('jagapi')
 
 jsonAPI.setConfig({
     graphiql: true, // Whether we want to use graphiql
