@@ -81,3 +81,40 @@ exports = module.exports = {
     close: jsonAPI.close
 }
 ```
+
+## Server Setup
+
+### Optional (Swagger UI)
+```
+npm install swagger-ui-express 
+```
+
+### Optional (GraphiQL console)
+```
+npm install express-graphiql-toolbox
+```
+
+### Start the server
+
+```js
+const api = require('./api')
+const swaggerUi = require('swagger-ui-express')
+const graphiql = require('express-graphiql-toolbox')
+
+/**
+ * To serve a Swagger UI Console
+ */
+api.server.use('/docs', swaggerUi.serve,
+    swaggerUi.setup(
+        null, true, null, null, null,
+        '/api/swagger.json', 'qBounty API Docs'
+    )
+)
+
+/**
+ * To serve a GraphiQL console
+ */
+api.server.use('/graphiql', graphiql({endpoint: '/api/'}))
+
+api.start()
+```
